@@ -1,0 +1,966 @@
+{
+  "asin": "B07CMS5Q6P",
+  "marketplace": "amazon.com",
+  "domainId": 1,
+  "currency": "USD",
+  "title": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black",
+  "manufacturer": "Logitech",
+  "productType": "standard",
+  "parentAsin": "B0HTMMKF37",
+  "url": "https://www.amazon.com/dp/B07CMS5Q6P",
+  "keepaUrl": "https://keepa.com/#!product/1-B07CMS5Q6P",
+  "imageUrl": "https://m.media-amazon.com/images/I/51sg9BLSMTL.jpg",
+  "imageUrls": [
+    "https://m.media-amazon.com/images/I/51sg9BLSMTL.jpg",
+    "https://m.media-amazon.com/images/I/6112vf8qlzL.jpg",
+    "https://m.media-amazon.com/images/I/71DLkBYoxpL.jpg",
+    "https://m.media-amazon.com/images/I/71uI248mm2L.jpg",
+    "https://m.media-amazon.com/images/I/71WTrPoNVbL.jpg",
+    "https://m.media-amazon.com/images/I/71j-vuEKtKL.jpg",
+    "https://m.media-amazon.com/images/I/615tib78-wL.jpg",
+    "https://m.media-amazon.com/images/I/71fIei6vopL.jpg",
+    "https://m.media-amazon.com/images/I/71IPHWzMR5L.jpg",
+    "https://m.media-amazon.com/images/I/71OWKFCC8YL.jpg",
+    "https://m.media-amazon.com/images/I/61gf8HtXsWL.jpg",
+    "https://m.media-amazon.com/images/I/61tU8w9xMFL.jpg"
+  ],
+  "categoryIds": [
+    402052011,
+    405592011
+  ],
+  "eanList": [
+    "0097855137692",
+    "6222066914204"
+  ],
+  "upcList": [
+    "097855137692"
+  ],
+  "coupon": null,
+  "trackingSince": "2018-05-15T08:56:00Z",
+  "lastPriceChange": "2026-12-25T05:51:00Z",
+  "lastUpdate": "2026-12-25T19:38:00Z",
+  "amazonPrice": 26.99,
+  "newPrice": 26.99,
+  "usedPrice": 29.95,
+  "buyBoxPrice": 26.99,
+  "listPrice": 39.99,
+  "newFbaPrice": 28.37,
+  "newFbmPrice": 38.99,
+  "warehousePrice": null,
+  "refurbishedPrice": null,
+  "collectiblePrice": null,
+  "tradeInPrice": null,
+  "lightningDealPrice": null,
+  "primeExclusivePrice": null,
+  "buyBoxShipping": 0,
+  "rating": 4.6,
+  "reviewCount": 41242,
+  "newOfferCount": 10,
+  "usedOfferCount": 1,
+  "refurbishedOfferCount": null,
+  "collectibleOfferCount": null,
+  "newFbaOfferCount": null,
+  "newFbmOfferCount": null,
+  "priceStats": {
+    "amazon": {
+      "lowestEver": {
+        "price": 22.49,
+        "date": "2025-11-18T10:26:00Z"
+      },
+      "highestEver": {
+        "price": 59.99,
+        "date": "2020-04-30T07:56:00Z"
+      },
+      "average30": 26.99,
+      "lowest30": 26.99,
+      "highest30": 26.99,
+      "average90": 28.62,
+      "lowest90": 26.99,
+      "highest90": 29.99,
+      "average180": 29.24,
+      "lowest180": 26.99,
+      "highest180": 30.99,
+      "average365": 29.84,
+      "lowest365": 26.49,
+      "highest365": 37.49
+    },
+    "new": {
+      "lowestEver": {
+        "price": 19.99,
+        "date": "2024-11-24T23:48:00Z"
+      },
+      "highestEver": {
+        "price": 80.79,
+        "date": "2020-05-16T10:38:00Z"
+      },
+      "average30": 26.99,
+      "lowest30": 26.99,
+      "highest30": 26.99,
+      "average90": 28.62,
+      "lowest90": 26.99,
+      "highest90": 29.99,
+      "average180": 29.23,
+      "lowest180": 26.99,
+      "highest180": 30.99,
+      "average365": 29.39,
+      "lowest365": 25.49,
+      "highest365": 59.99
+    },
+    "used": {
+      "lowestEver": {
+        "price": 15.59,
+        "date": "2026-09-24T17:01:00Z"
+      },
+      "highestEver": {
+        "price": 89.99,
+        "date": "2021-01-15T20:40:00Z"
+      },
+      "average30": 21.77,
+      "lowest30": 16.73,
+      "highest30": 52.95,
+      "average90": 21.77,
+      "lowest90": 16.73,
+      "highest90": 52.95,
+      "average180": 22.55,
+      "lowest180": 15.59,
+      "highest180": 52.95,
+      "average365": 23.07,
+      "lowest365": 15.59,
+      "highest365": 52.95
+    },
+    "listPrice": {
+      "lowestEver": {
+        "price": 39.99,
+        "date": "2026-12-14T10:18:00Z"
+      },
+      "highestEver": {
+        "price": 59.99,
+        "date": "2021-06-25T21:54:00Z"
+      },
+      "average30": 46.19,
+      "lowest30": 39.99,
+      "highest30": 49.99,
+      "average90": 48.72,
+      "lowest90": 39.99,
+      "highest90": 49.99,
+      "average180": 49.36,
+      "lowest180": 39.99,
+      "highest180": 49.99,
+      "average365": 49.67,
+      "lowest365": 39.99,
+      "highest365": 49.99
+    },
+    "newFbm": {
+      "lowestEver": {
+        "price": 24.49,
+        "date": "2025-10-11T18:40:00Z"
+      },
+      "highestEver": {
+        "price": 177.45,
+        "date": "2023-11-16T04:00:00Z"
+      },
+      "average30": 37.73,
+      "lowest30": 27.51,
+      "highest30": 58.98,
+      "average90": 37.04,
+      "lowest90": 27.51,
+      "highest90": 58.98,
+      "average180": 37.44,
+      "lowest180": 27.51,
+      "highest180": 58.98,
+      "average365": 35.51,
+      "lowest365": 26.99,
+      "highest365": 59.99
+    },
+    "lightningDeal": {
+      "lowestEver": {
+        "price": 29.99,
+        "date": "2021-06-21T07:00:00Z"
+      },
+      "highestEver": {
+        "price": 34.98,
+        "date": "2023-10-10T07:00:00Z"
+      }
+    },
+    "warehouse": {
+      "lowestEver": {
+        "price": 15.59,
+        "date": "2026-09-24T17:01:00Z"
+      },
+      "highestEver": {
+        "price": 49.85,
+        "date": "2020-11-09T08:08:00Z"
+      },
+      "average30": 20.59,
+      "lowest30": 16.73,
+      "highest30": 25.64,
+      "average90": 21.39,
+      "lowest90": 16.73,
+      "highest90": 27.02,
+      "average180": 22.29,
+      "lowest180": 15.59,
+      "highest180": 27.02,
+      "average365": 23.06,
+      "lowest365": 15.59,
+      "highest365": 30.38
+    },
+    "newFba": {
+      "lowestEver": {
+        "price": 25.49,
+        "date": "2026-03-20T12:28:00Z"
+      },
+      "highestEver": {
+        "price": 89.99,
+        "date": "2020-06-23T04:16:00Z"
+      },
+      "average30": 32.98,
+      "lowest30": 26.99,
+      "highest30": 39.95,
+      "average90": 34.1,
+      "lowest90": 26.99,
+      "highest90": 59.97,
+      "average180": 36.23,
+      "lowest180": 26.99,
+      "highest180": 59.99,
+      "average365": 38.18,
+      "lowest365": 25.49,
+      "highest365": 59.99
+    },
+    "buyBox": {
+      "lowestEver": {
+        "price": 22.49,
+        "date": "2025-11-18T10:26:00Z"
+      },
+      "highestEver": {
+        "price": 96,
+        "date": "2018-05-21T23:34:00Z"
+      },
+      "average30": 26.99,
+      "lowest30": 26.99,
+      "highest30": 26.99,
+      "average90": 28.62,
+      "lowest90": 26.99,
+      "highest90": 29.99,
+      "average180": 29.24,
+      "lowest180": 26.99,
+      "highest180": 30.99,
+      "average365": 29.75,
+      "lowest365": 25.49,
+      "highest365": 37.49
+    },
+    "usedLikeNew": {
+      "lowestEver": {
+        "price": 16.49,
+        "date": "2026-09-24T16:07:00Z"
+      },
+      "highestEver": {
+        "price": 89.99,
+        "date": "2021-01-07T19:44:00Z"
+      },
+      "average30": 25.45,
+      "lowest30": 17.54,
+      "highest30": 52.95,
+      "average90": 24.76,
+      "lowest90": 17.54,
+      "highest90": 52.95,
+      "average180": 25.18,
+      "lowest180": 16.49,
+      "highest180": 52.95,
+      "average365": 25.15,
+      "lowest365": 16.49,
+      "highest365": 52.95
+    },
+    "usedVeryGood": {
+      "lowestEver": {
+        "price": 16.19,
+        "date": "2026-09-24T16:07:00Z"
+      },
+      "highestEver": {
+        "price": 70.87,
+        "date": "2018-11-10T07:38:00Z"
+      },
+      "average30": 21.99,
+      "lowest30": 17.27,
+      "highest30": 25.37,
+      "average90": 22.97,
+      "lowest90": 17.27,
+      "highest90": 28.19,
+      "average180": 23.77,
+      "lowest180": 16.19,
+      "highest180": 28.21,
+      "average365": 24.03,
+      "lowest365": 16.19,
+      "highest365": 30.38
+    },
+    "usedGood": {
+      "lowestEver": {
+        "price": 15.89,
+        "date": "2026-09-24T22:21:00Z"
+      },
+      "highestEver": {
+        "price": 61.37,
+        "date": "2020-09-22T23:40:00Z"
+      },
+      "average30": 18.31,
+      "lowest30": 17,
+      "highest30": 25.1,
+      "average90": 21.69,
+      "lowest90": 17,
+      "highest90": 27.89,
+      "average180": 22.78,
+      "lowest180": 15.89,
+      "highest180": 27.89,
+      "average365": 23.2,
+      "lowest365": 15.89,
+      "highest365": 29.37
+    },
+    "usedAcceptable": {
+      "lowestEver": {
+        "price": 15.59,
+        "date": "2026-09-24T17:01:00Z"
+      },
+      "highestEver": {
+        "price": 37.67,
+        "date": "2022-04-03T12:10:00Z"
+      },
+      "average30": 17.16,
+      "lowest30": 16.73,
+      "highest30": 17.54,
+      "average90": 20.95,
+      "lowest90": 16.73,
+      "highest90": 27.02,
+      "average180": 22.32,
+      "lowest180": 15.59,
+      "highest180": 27.02,
+      "average365": 22.63,
+      "lowest365": 15.59,
+      "highest365": 29.05
+    },
+    "primeExclusive": {
+      "lowestEver": {
+        "price": 27.05,
+        "date": "2026-06-24T05:32:00Z"
+      },
+      "highestEver": {
+        "price": 34.99,
+        "date": "2024-10-08T07:00:00Z"
+      },
+      "average365": 27.57,
+      "lowest365": 27.05,
+      "highest365": 29.44
+    }
+  },
+  "currentPrice": 26.99,
+  "priceBasis": "buyBox",
+  "priceVsAverage30Percent": 0,
+  "priceVsAverage90Percent": -5.7,
+  "isLowest90": true,
+  "isLowestEver": false,
+  "outOfStockPercentage90": {
+    "amazon": 0,
+    "new": 0,
+    "used": 4,
+    "listPrice": 0,
+    "newFbm": 0,
+    "lightningDeal": 100,
+    "warehouse": 6,
+    "newFba": 12,
+    "buyBox": 0,
+    "usedLikeNew": 6,
+    "usedVeryGood": 17,
+    "usedGood": 27,
+    "usedAcceptable": 28,
+    "primeExclusive": 100
+  },
+  "variations": [
+    {
+      "asin": "B0HG3NNJYM",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Keyboard"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B0HG3S3HK9",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Keyboard"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B0HRX7LYGP",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B09YJ44G2B",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B0GVSDM5CL",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B07CMS5Q6P",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Black"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31zy93Vq31L.jpg"
+    },
+    {
+      "asin": "B09YJ6C61T",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Lilac"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/310Rf2e7jKL.jpg"
+    },
+    {
+      "asin": "B086PJKVVT",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Lilac"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/310Rf2e7jKL.jpg"
+    },
+    {
+      "asin": "B0BWLNSRFR",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Mint"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31wsyg1W8jL.jpg"
+    },
+    {
+      "asin": "B086PDW7BB",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Blue"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31Gdp5dSReL.jpg"
+    },
+    {
+      "asin": "B09YJ84DHT",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Blue"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31Gdp5dSReL.jpg"
+    },
+    {
+      "asin": "B0HG3T96KQ",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Keyboard"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    },
+    {
+      "asin": "B0HG3MDWM8",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Keyboard"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    },
+    {
+      "asin": "B0HRWX4BXL",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    },
+    {
+      "asin": "B08SYJ32T3",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "Mint"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/31wsyg1W8jL.jpg"
+    },
+    {
+      "asin": "B09YJ527WN",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse + Headset"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    },
+    {
+      "asin": "B0GVS7RRSL",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305 X Superlight"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    },
+    {
+      "asin": "B07CMS5Q6N",
+      "attributes": [
+        {
+          "dimension": "Color",
+          "value": "White"
+        },
+        {
+          "dimension": "ModelVariant",
+          "value": "G305"
+        },
+        {
+          "dimension": "SetName",
+          "value": "Mouse"
+        }
+      ],
+      "image": "https://m.media-amazon.com/images/I/216Y+SzAPLL.jpg"
+    }
+  ],
+  "variationCount": 18,
+  "historyDays": 365,
+  "priceHistory": {
+    "amazon": [
+      {
+        "date": "2026-11-02T08:32:00Z",
+        "price": 29.47
+      },
+      {
+        "date": "2026-11-02T10:14:00Z",
+        "price": 29.49
+      },
+      {
+        "date": "2026-11-19T08:07:00Z",
+        "price": 27.51
+      },
+      {
+        "date": "2026-11-19T18:59:00Z",
+        "price": 26.99
+      }
+    ],
+    "new": [
+      {
+        "date": "2026-11-15T15:53:00Z",
+        "price": 28.99
+      },
+      {
+        "date": "2026-11-15T17:52:00Z",
+        "price": 29.49
+      },
+      {
+        "date": "2026-11-19T08:07:00Z",
+        "price": 27.51
+      },
+      {
+        "date": "2026-11-19T18:59:00Z",
+        "price": 26.99
+      }
+    ],
+    "used": [
+      {
+        "date": "2026-12-24T16:18:00Z",
+        "price": 17.54
+      },
+      {
+        "date": "2026-12-24T18:50:00Z",
+        "price": 29.95
+      },
+      {
+        "date": "2026-12-25T04:30:00Z",
+        "price": 17.54
+      },
+      {
+        "date": "2026-12-25T05:51:00Z",
+        "price": 29.95
+      }
+    ],
+    "listPrice": [
+      {
+        "date": "2025-05-18T07:08:00Z",
+        "price": 49.99
+      },
+      {
+        "date": "2026-05-15T01:00:00Z",
+        "price": 49.95
+      },
+      {
+        "date": "2026-06-23T22:04:00Z",
+        "price": 49.99
+      },
+      {
+        "date": "2026-12-14T10:18:00Z",
+        "price": 39.99
+      }
+    ],
+    "newFbm": [
+      {
+        "date": "2026-11-19T08:07:00Z",
+        "price": 27.51,
+        "shipping": 0
+      },
+      {
+        "date": "2026-11-30T15:57:00Z",
+        "price": 38.99,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-22T19:14:00Z",
+        "price": 58.98,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-23T16:34:00Z",
+        "price": 38.99,
+        "shipping": 0
+      }
+    ],
+    "warehouse": [
+      {
+        "date": "2026-12-22T16:37:00Z",
+        "price": 16.73
+      },
+      {
+        "date": "2026-12-24T03:01:00Z",
+        "price": 17
+      },
+      {
+        "date": "2026-12-24T13:09:00Z",
+        "price": 17.54
+      },
+      {
+        "date": "2026-12-24T20:23:00Z",
+        "price": null
+      }
+    ],
+    "newFba": [
+      {
+        "date": "2026-12-23T20:14:00Z",
+        "price": 28.28
+      },
+      {
+        "date": "2026-12-23T20:44:00Z",
+        "price": 28.36
+      },
+      {
+        "date": "2026-12-23T21:22:00Z",
+        "price": 28.39
+      },
+      {
+        "date": "2026-12-23T21:46:00Z",
+        "price": 28.37
+      }
+    ],
+    "buyBox": [
+      {
+        "date": "2026-11-02T08:32:00Z",
+        "price": 29.47,
+        "shipping": 0
+      },
+      {
+        "date": "2026-11-02T10:14:00Z",
+        "price": 29.49,
+        "shipping": 0
+      },
+      {
+        "date": "2026-11-19T08:07:00Z",
+        "price": 27.51,
+        "shipping": 0
+      },
+      {
+        "date": "2026-11-19T18:59:00Z",
+        "price": 26.99,
+        "shipping": 0
+      }
+    ],
+    "usedLikeNew": [
+      {
+        "date": "2026-12-21T18:02:00Z",
+        "price": 17.54,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-23T22:06:00Z",
+        "price": 29.95,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-24T03:01:00Z",
+        "price": 17.54,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-24T20:23:00Z",
+        "price": 29.95,
+        "shipping": 0
+      }
+    ],
+    "usedVeryGood": [
+      {
+        "date": "2026-12-22T16:37:00Z",
+        "price": 17.27,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-23T21:46:00Z",
+        "price": null,
+        "shipping": null
+      },
+      {
+        "date": "2026-12-24T06:16:00Z",
+        "price": 17.27,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-24T08:00:00Z",
+        "price": null,
+        "shipping": null
+      }
+    ],
+    "usedGood": [
+      {
+        "date": "2026-12-19T07:41:00Z",
+        "price": 17,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-19T16:58:00Z",
+        "price": 17.54,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-21T18:02:00Z",
+        "price": 17,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-24T17:27:00Z",
+        "price": null,
+        "shipping": null
+      }
+    ],
+    "usedAcceptable": [
+      {
+        "date": "2026-12-21T19:40:00Z",
+        "price": 16.73,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-22T08:00:00Z",
+        "price": null,
+        "shipping": null
+      },
+      {
+        "date": "2026-12-22T16:37:00Z",
+        "price": 16.73,
+        "shipping": 0
+      },
+      {
+        "date": "2026-12-24T03:01:00Z",
+        "price": null,
+        "shipping": null
+      }
+    ],
+    "primeExclusive": [
+      {
+        "date": "2025-10-09T07:12:00Z",
+        "price": null
+      },
+      {
+        "date": "2026-06-23T08:34:00Z",
+        "price": 29.44
+      },
+      {
+        "date": "2026-06-24T05:32:00Z",
+        "price": 27.05
+      },
+      {
+        "date": "2026-06-27T08:40:00Z",
+        "price": null
+      }
+    ]
+  },
+  "scrapedAt": "2026-12-25T19:51:04Z",
+  "searchQuery": "wireless mouse",
+  "searchPosition": 2
+}
